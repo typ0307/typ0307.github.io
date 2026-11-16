@@ -37,7 +37,7 @@ const projects = [
     category: "STREAMLIT",
     index: "04",
     description: "Weverse 콘텐츠를 한눈에 확인하는 뷰어",
-    appUrl: "https://weverse-viewer.streamlit.app/",
+    appUrl: "https://weverse-viewer.vercel.app/",
     repoUrl: "https://github.com/typ0307/weverse-viewer",
     accent: "pink",
   },
