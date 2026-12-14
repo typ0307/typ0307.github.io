@@ -184,7 +184,7 @@ export default function App() {
               KWANGYA <span>PORTAL</span>
             </h2>
             <p className="kv-description">
-              에스파 세계관에서 영감을 받은 작은 도구 여덟 개를 한 곳에
+              에스파 세계관에서 영감을 받은 작은 도구들을 한 곳에
               모았습니다.
               <br />
               원하는 프로젝트를 골라 바로 이동해 보세요.
