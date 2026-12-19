@@ -73,6 +73,15 @@ const projects = [
     repoUrl: "https://github.com/typ0307/jutaek-bokgwon",
     accent: "orange",
   },
+  {
+    name: "breakeip",
+    label: "정뽀 BREAKEIP",
+    index: "09",
+    description: "정보처리기사 실기 개인 학습 사이트",
+    appUrl: "https://breakeip.vercel.app/",
+    repoUrl: "https://github.com/typ0307/breakeip",
+    accent: "violet",
+  },
 ];
 
 function Sparkles({ count = 5, className = "kv-sparkles" }) {
