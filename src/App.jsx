@@ -82,6 +82,15 @@ const projects = [
     repoUrl: "https://github.com/typ0307/breakeip",
     accent: "violet",
   },
+  {
+    name: "breakmal",
+    label: "말뽀 BREAKMAL",
+    index: "10",
+    description: "한글 맞춤법·어휘 학습 사이트",
+    appUrl: "https://breakmal.vercel.app/",
+    repoUrl: "https://github.com/typ0307/breakmal",
+    accent: "violet",
+  },
 ];
 
 function Sparkles({ count = 5, className = "kv-sparkles" }) {
